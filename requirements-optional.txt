@@ -6,6 +6,7 @@ gradio_client>=1.0
 # RESTORE_BACKEND=gfpgan    (local restoration, pulls in PyTorch, needs several GB and a GPU for speed)
 # gfpgan
 # torch
+#testRu
 
 # FACE_BACKEND=deepface     (alternative to insightface, MIT-licensed code)
 # deepface
