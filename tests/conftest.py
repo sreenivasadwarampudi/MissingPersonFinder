@@ -19,8 +19,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import pytest  # noqa: E402
 from fastapi.testclient import TestClient  # noqa: E402
 
-from app.main import app  # noqa: E402
-from app.security import limiter  # noqa: E402
+from app.main import app # noqa: E402
+from app.security import limiter # noqa: E402
 
 
 @pytest.fixture()
