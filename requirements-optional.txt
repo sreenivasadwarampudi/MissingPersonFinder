@@ -10,6 +10,7 @@ gradio_client>=1.0
 # FACE_BACKEND=deepface     (alternative to insightface, MIT-licensed code)
 # deepface
 # tf-keras
+#testSreeni
 
 # iPhone HEIC photos
 pillow-heif>=0.16
